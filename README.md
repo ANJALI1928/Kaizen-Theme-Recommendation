@@ -1,8 +1,10 @@
-# Kaizen theme search and department recommendation
+# Kaizen Theme Search and Department Recommendation
 
 A Streamlit application for finding related process-improvement themes and identifying departments associated with them.
 
 The search module normalises text, builds unigram and bigram TF-IDF features, ranks themes by cosine similarity and filters results by a configurable threshold. Recommendations are taken from matching theme records and deduplicated.
+
+**Contents:** [Run](#run) · [Structure](#structure)
 
 ## Run
 
